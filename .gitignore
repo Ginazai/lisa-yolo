@@ -1,2 +1,5 @@
 LISA_YOLO
 yolo_env
+yolov8n.pt
+utils
+runs
